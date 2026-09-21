@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1269 >>
+stream
+BT
+/F1 16 Tf
+50 750 Td
+(MOHAMMED AHMED) Tj
+0 -20 Td
+/F1 11 Tf
+(Full-Stack & Mobile Developer) Tj
+0 -15 Td
+/F1 9 Tf
+(Addis Ababa, Ethiopia | moahmedsaeed325@gmail.com | github.com/mohammedAhmed325) Tj
+0 -30 Td
+/F1 12 Tf
+(SUMMARY) Tj
+0 -15 Td
+/F1 10 Tf
+(Laser-focused programmer and team worker. Experience building web and mobile applications) Tj
+0 -14 Td
+(using Next.js, React.js, React Native, Hono.js, Node.js, Python, PostgreSQL, and Cloudflare D1.) Tj
+0 -25 Td
+/F1 12 Tf
+(WORK EXPERIENCE) Tj
+0 -15 Td
+/F1 10 Tf
+(Intern Full-Stack Developer | Software Studio | Jul 2025 - Sep 2025) Tj
+0 -14 Td
+(- Built full-stack web applications and edge microservices with Next.js, React.js, and Hono.js.) Tj
+0 -14 Td
+(- Implemented relational database integration with Cloudflare D1 SQL database.) Tj
+0 -14 Td
+(- Optimized edge API response times and client-side page rendering.) Tj
+0 -25 Td
+/F1 12 Tf
+(EDUCATION) Tj
+0 -15 Td
+/F1 10 Tf
+(Bachelor of Science in Computer Science) Tj
+0 -14 Td
+(American College of Technology - ACT | Addis Ababa, 4 Kilo, Ethiopia) Tj
+0 -25 Td
+/F1 12 Tf
+(TECHNICAL SKILLS) Tj
+0 -15 Td
+/F1 10 Tf
+(- Frontend & Mobile: React, Next.js, React Native, Tailwind CSS) Tj
+0 -14 Td
+(- Backend & Edge: Node.js, Hono.js, Python, Cloudflare D1, PostgreSQL) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000233 00000 n 
+0000001569 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1639
+%%EOF

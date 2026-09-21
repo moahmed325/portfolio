@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+
+    <title>Meareg Teame | Full Stack & AI Engineer</title>
+    <meta name="description" content="Meareg Teame - Full Stack & AI Engineer building scalable, intelligent systems. Specializing in Python, Golang, Node.js, React, and AI integration." />
+    <meta name="keywords" content="Full Stack Developer, AI Engineer, Python, Golang, Node.js, React, Next.js, Software Engineer" />
+    <meta name="author" content="Meareg Teame" />
+
+    <link rel="canonical" href="https://meareg.tech/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://meareg.tech/" />
+    <meta property="og:title" content="Meareg Teame | Full Stack & AI Engineer" />
+    <meta property="og:description" content="Backend-focused Full Stack & AI Engineer building scalable, intelligent systems with Python, Golang, Node.js, React, and AI integration." />
+    <meta property="og:image" content="https://meareg.tech/og-image.jpg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Meareg Teame | Full Stack & AI Engineer" />
+    <meta name="twitter:description" content="Backend-focused Full Stack & AI Engineer building scalable, intelligent systems." />
+    <meta name="twitter:image" content="https://meareg.tech/og-image.jpg" />
+    <meta name="twitter:creator" content="@meareg_official" />
+    <script type="module" crossorigin src="/assets/index-DbcH2hjD.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CZE3pa3_.css">
+  </head>
+  <body>
+    <div id="root" class="film-grain"></div>
+  </body>
+</html>
