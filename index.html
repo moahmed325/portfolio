@@ -117,16 +117,17 @@
     .portrait img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
 
     /* Projects */
-    .projects { display: grid; gap: 28px; margin-top: 48px; }
+    .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 48px; }
     .project {
-      display: grid; grid-template-columns: 1.05fr 1fr; gap: 0; overflow: hidden;
+      display: flex; flex-direction: column; overflow: hidden;
       border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);
+      transition: border-color .2s;
     }
-    .project:nth-child(even) .shot { order: 2; }
-    .shot { background: #0b0c0e; border-right: 1px solid var(--border); }
-    .project:nth-child(even) .shot { border-right: 0; border-left: 1px solid var(--border); }
-    .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; aspect-ratio: 16 / 10; }
-    .project-body { padding: 36px; display: flex; flex-direction: column; gap: 16px; }
+    .project:hover { border-color: var(--border-strong); }
+    .shot { display: block; background: #0b0c0e; border-bottom: 1px solid var(--border); overflow: hidden; }
+    .shot img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; transition: transform .5s ease; }
+    .project:hover .shot img { transform: scale(1.02); }
+    .project-body { flex: 1; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
     .project-body p { color: var(--muted); }
     .points { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; color: var(--muted); font-size: 15.5px; }
     .points li { padding-left: 18px; position: relative; }
@@ -162,14 +163,14 @@
     .js .reveal.in { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+      .shot img, .project:hover .shot img { transition: none; transform: none; }
       .js .reveal { opacity: 1; transform: none; transition: none; }
     }
 
     @media (max-width: 900px) {
       .hero-inner { grid-template-columns: 1fr; gap: 36px; }
       .portrait { width: 160px; height: 160px; order: -1; }
-      .project, .project:nth-child(even) { grid-template-columns: 1fr; }
-      .project .shot, .project:nth-child(even) .shot { order: 0; border: 0; border-bottom: 1px solid var(--border); }
+      .projects { grid-template-columns: 1fr; }
       .skills { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 640px) {
