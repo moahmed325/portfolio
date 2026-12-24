@@ -1,78 +1,138 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 7 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:moahmedsaeed325@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 190.1872 683.44 316.9864 694 ] /Subtype /Link /Type /Annot
+>>
 endobj
 4 0 obj
-<< /Length 1269 >>
-stream
-BT
-/F1 16 Tf
-50 750 Td
-(MOHAMMED AHMED) Tj
-0 -20 Td
-/F1 11 Tf
-(Full-Stack & Mobile Developer) Tj
-0 -15 Td
-/F1 9 Tf
-(Addis Ababa, Ethiopia | moahmedsaeed325@gmail.com | github.com/mohammedAhmed325) Tj
-0 -30 Td
-/F1 12 Tf
-(SUMMARY) Tj
-0 -15 Td
-/F1 10 Tf
-(Laser-focused programmer and team worker. Experience building web and mobile applications) Tj
-0 -14 Td
-(using Next.js, React.js, React Native, Hono.js, Node.js, Python, PostgreSQL, and Cloudflare D1.) Tj
-0 -25 Td
-/F1 12 Tf
-(WORK EXPERIENCE) Tj
-0 -15 Td
-/F1 10 Tf
-(Intern Full-Stack Developer | Software Studio | Jul 2025 - Sep 2025) Tj
-0 -14 Td
-(- Built full-stack web applications and edge microservices with Next.js, React.js, and Hono.js.) Tj
-0 -14 Td
-(- Implemented relational database integration with Cloudflare D1 SQL database.) Tj
-0 -14 Td
-(- Optimized edge API response times and client-side page rendering.) Tj
-0 -25 Td
-/F1 12 Tf
-(EDUCATION) Tj
-0 -15 Td
-/F1 10 Tf
-(Bachelor of Science in Computer Science) Tj
-0 -14 Td
-(American College of Technology - ACT | Addis Ababa, 4 Kilo, Ethiopia) Tj
-0 -25 Td
-/F1 12 Tf
-(TECHNICAL SKILLS) Tj
-0 -15 Td
-/F1 10 Tf
-(- Frontend & Mobile: React, Next.js, React Native, Tailwind CSS) Tj
-0 -14 Td
-(- Backend & Edge: Node.js, Hono.js, Python, Cloudflare D1, PostgreSQL) Tj
-ET
-endstream
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/moahmed325)
+>> /Border [ 0 0 0 ] /Rect [ 324.1672 683.44 423.4576 694 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/mohammed-ahmed-31592b3b5/)
+>> /Border [ 0 0 0 ] /Rect [ 60 671.44 243.8936 682 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://portfolio-sand-five-69.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 251.0744 671.44 283.3528 682 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://achiviiweb.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 60 546.6 145.527 557.4 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/moahmed325/AchiviiWeb)
+>> /Border [ 0 0 0 ] /Rect [ 152.871 546.6 301.425 557.4 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://front-end-silk-one.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 60 451.2 174.039 462 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/moahmed325/classic-et-shortener)
+>> /Border [ 0 0 0 ] /Rect [ 181.383 451.2 363.948 462 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/Annots [ 3 0 R 4 0 R 5 0 R 6 0 R 8 0 R 9 0 R 10 0 R 11 0 R ] /Contents 16 0 R /MediaBox [ 0 0 612 792 ] /Parent 15 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+13 0 obj
+<<
+/PageMode /UseNone /Pages 15 0 R /Type /Catalog
+>>
+endobj
+14 0 obj
+<<
+/Author (Mohammed Ahmed) /CreationDate (D:20261224141008+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261224141008+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (Full-Stack & Mobile Developer) /Title (Mohammed Ahmed - CV) /Trapped /False
+>>
+endobj
+15 0 obj
+<<
+/Count 1 /Kids [ 12 0 R ] /Type /Pages
+>>
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2241
+>>
+stream
+GauHL>BAdb&q801kbfl8a#LN<n%:1PB#74o,WKF[X*>5"!t)?pOlS3dRNI#O15=SE-Oe,2?uUt+>G&JkFghl&Gi7?&-il::iT-15IK8=8r46*fn/MYkdJ"l8Za/g]bHF9t*.:%l]k4V(Cr+SuS0+;Vi,>md&1//On-j2B;(EGaBAJK(5p*[N(PD]AKQe",b8@iT\peJ"fkKOP+/.9@L;EO%#0hJ]Rl@Zdmd/_\b,:3'l<'6`#p8(l9IW?mj#o/[U+Gu2jh9T)hf&\`6r5kjG2(T'?t9)Ue+h:LA#c1`,u`g=5VK',.=k(P2XLB>RiK=AY`?6-kBE@Y\2CJ=p?LSEnu%%0"Bcue.tSViK#W<&$),S&7$@SV`;",pk>X+?WI[.a(odb!=!/=WQ!lJkQP`Y=d4%:O`.B6@``6fP>4W](?s9&6`n[aV1(mL2"J_^`AF"SsF0,`29q']7XGh'N0"O"A/%+G`DL5/`?63M*SBW+iQ=jbMb0#HZ>XU9I(':?NA[)<R@o*Q%.YpKU1=QR[S3e\oS4-UA0U!]3QtS6$$LREPBF%eWmEkb\G#F/OAR_2Qf.IJ\UaR\_#\-t6]mrcRU"qfl^^ZGtD]Wjh1qcBa/k(`eSUsFEn0=3sPQPQMMoi4+UU=D6m_EJo^dok:QT2]Ch\nB?oU*_Z)']dQRug:-lD3l1el-@2ZP=rLFGDP;U,.W51.D!YoE*u--BqH8/[t(O)QikmkON'jN,Gf4%!pmBe6&L-mMg-57R;[)1!kmqoU\sZ)?T&Q0M!)?]NiStog[oVo0)K*XCHCS,eHTbI"bMn*bC#K-#*4)!d(a$lo1H#m`ob6].<<TS?ZICPBh?5;hk7JfmBRl#^?U/$?iYW5IMR(@HQ9"$T#m>OSlU:f)c6Q6$7mkKN++*dg5=qIOsK&-)j@F,<B:%db3=Wq"G2^M1+K9'I6FERV)iaP-$<dg1?HLV.CF1"Gu*\q!-:YHbsGi1r_4T6R6-bP=grTl8:8a:n??77#VNu_R\#9mSQRp@qe9[42H96_%ub&1WWS=n%^%7-e2n+ODEo3#S)@<=T/S1`>V=J&n8u=$'j%5_;PTDN:J3PZS^:]DPe3l\&=nK+ukOrB8D&>@7hCn7lRD\<8%sH3A+sMe_-S:g+S:6:k)")*qFPuNtU0<#8sEXbbc)M/5n63AA+.J^<hBmY%gfkm+MUQaG^5_n<rRJC^OIKi!Q>@'+t?7;6D(WF3:Ir#&bf_&L0oqa@-P<\@jm-[1H4\2]&L9M29Pm$%ru#ehg:$?8Z&h'DIbm)io`ZWhO<4'cd6<'"]<]MRpBqTQIZNk1^,RNd5;OD@.&5M-<RVOcOP;'HoAe9i=WCWPh=XZf68TObWpf^(6FMq"gLqS/cJ5VXb9-C2ZmDNd3$9,Eu2,MsmB$^BQHrjk;F(-&p9&W>$k:El6?7V)2Xos+im;C6k_B0=]5hlPk27W)?Z2Grtc/G=/Lr&J)MlH9s/3<mB%3nE!j[,h!-".q;m0VhE(cjdO4YVT9`9[q/m7&e60^.#1bm9c2*-KM8(=No`tuWi]3/$gV.2f(.^m3rO5Eo+_K0*=Zn@K?N,Ee7,3@m[JoJr>urC+kJ,&4D;F;*B3nLZ'ad@8[ktM@Og:`I*!3.?I43PN%q_I97<phmb=eh(A6$B43]2&0\\I#V?nJ]b%O36MpDM8`cHfd7T(Y!-M>k]m?Q'TZeEKeHhWGk$!Qd`97_C;/OS!MRa=PL/Bh!XfWH6k>iT)Cf/XMA&q(nJI32,tp*pr_q=XKT_V[RJ?7qsM9b[@>DPFpO9+k5S\3eP!_>MM%7Zm#:U+nuL1e69BPOa"`hLg"KpUtsQ*eXH/Y8[tT/k`=S!r$o>Z=gag8tlJE+[O=[*8.$<.3!UX8Mc?HqsLAELh<VjNV;3<r]e!E9i08o(e5F\3?%WYN##YP0jhhodd;a3MYCf0=,3uDM;>hJeD4<t2Y2`Dco\iZp:BE@r]3/+0:b`=IPWqZVFe'^IBaotjTTX$O-^>oM[lj+g]#qGh0E0Q-;[pg%+cqg,>$?sA#YPd[\@BN1`e`e""\$'X1\`o"mVf*S<@QR'/PI-0@7"m_)_!u"D?WQ1H:b$4qXX'US.eg42U0(552U0B^0fSGMm"iH71.hU'Z4gmu-@fm(2td\TbL\]CSo*n,^bg0lJ,':!6nd:94%/lkHCRZI9i2#7/THLsM^"ZQ#@MV".o.,Vkp&g4Y2P(o<c.9tp4pR=@O5*;p<b>b2*~>endstream
 endobj
 xref
-0 6
+0 17
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000233 00000 n 
-0000001569 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000386 00000 n 
+0000000560 00000 n 
+0000000752 00000 n 
+0000000939 00000 n 
+0000001051 00000 n 
+0000001220 00000 n 
+0000001404 00000 n 
+0000001580 00000 n 
+0000001773 00000 n 
+0000002031 00000 n 
+0000002101 00000 n 
+0000002403 00000 n 
+0000002464 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<<
+/ID 
+[<f4cd37aceb21d7cc16fb39bfd65761f7><f4cd37aceb21d7cc16fb39bfd65761f7>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 14 0 R
+/Root 13 0 R
+/Size 17
+>>
 startxref
-1639
+4797
 %%EOF
